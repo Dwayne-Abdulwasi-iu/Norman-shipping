@@ -11,7 +11,7 @@ services:
       - key: PORT
         value: 10000
       - key: CORS_ORIGIN
-        value: https://primeroute-cargos.onrender.com
+        value: https://norman-shipping.onrender.com
       - key: MONGODB_URI
         sync: false
       - key: JWT_SECRET
